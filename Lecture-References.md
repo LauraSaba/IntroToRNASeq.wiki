@@ -30,3 +30,5 @@ RNA-Seq Power Analyses/Sample Size Calculations - [Bi and Lui 2016](https://bmcb
 RNA-Seq Power Analyses/Sample Size Calculations - [Busby et al 2013](https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btt015)
 
 ERCC Synthetic Spike-Ins for RNA-Seq - [Jiang et al 2011](http://genome.cshlp.org/content/21/9/1543.long)
+
+Quality-based Trimming Recommendations - [Williams et al 2016](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-0956-2)
