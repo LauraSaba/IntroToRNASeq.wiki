@@ -21,6 +21,6 @@ Influence of RNA extraction - [Sultan et al 2014](http://bmcgenomics.biomedcentr
 
 RNA-Seq Power Analyses/Sample Size Calculations - [Ching et al 2014](http://rnajournal.cshlp.org/content/early/2014/09/22/rna.046011.114)
 
-RNA-Seq Power Analyses/Sample Size Calculations - [Bi an dLui 2016](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-0994-9)
+RNA-Seq Power Analyses/Sample Size Calculations - [Bi and Lui 2016](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-0994-9)
 
 RNA-Seq Power Analyses/Sample Size Calculations - [Busby et al 2013](https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btt015)
