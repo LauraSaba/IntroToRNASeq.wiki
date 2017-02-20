@@ -14,5 +14,7 @@ RNA Separation - [Kukurba and Montgomery 2015](http://cshprotocols.cshlp.org/con
 
 Library Preparation - [Corney and Basturea 2013](https://www.labome.com/method/RNA-seq-Using-Next-Generation-Sequencing.html)
 
+Sequencing Depth - [Sims et al 2014](http://www.nature.com/nrg/journal/v15/n2/full/nrg3642.html)
+
 # Additional References
 Influence of RNA extraction - [Sultan et al 2014](http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-15-675)
