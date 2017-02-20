@@ -16,6 +16,10 @@ Library Preparation - [Corney and Basturea 2013](https://www.labome.com/method/R
 
 Sequencing Depth - [Sims et al 2014](http://www.nature.com/nrg/journal/v15/n2/full/nrg3642.html)
 
+CuffLinks Protocol (older Tuxedo Pipeline) - [Trapnell et al 2012](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html)
+
+StringTie Protocol (newer Tuxedo Pipeline) - [Pertea et al 2016](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.095.html)
+
 # Additional References
 Influence of RNA extraction - [Sultan et al 2014](http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-15-675)
 
