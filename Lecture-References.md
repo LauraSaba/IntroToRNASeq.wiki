@@ -38,6 +38,7 @@ ERCC Synthetic Spike-Ins - [ThermoFisher](https://www.thermofisher.com/order/cat
 * [HISAT2](https://ccb.jhu.edu/software/hisat2/index.shtml)
 * [SAMtools](http://www.htslib.org/)
 * [SAM format](https://samtools.github.io/hts-specs/SAMv1.pdf)
+* [Decoding SAM flags](https://broadinstitute.github.io/picard/explain-flags.html)
 
 ### Transcript Discovery
 * [StringTie](https://ccb.jhu.edu/software/stringtie/)
@@ -46,7 +47,23 @@ ERCC Synthetic Spike-Ins - [ThermoFisher](https://www.thermofisher.com/order/cat
 
 ### Quantification
 * [RSEM](https://deweylab.github.io/RSEM/)
-*
+* [RUVSeq](https://bioconductor.org/packages/release/bioc/html/RUVSeq.html)
+
+## Differential Expression
+[DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
+
+[False Discovery Rate](https://www.jstor.org/stable/2346101?seq=1#page_scan_tab_contents)
+
+Alternative splicing - [MISO](https://miso.readthedocs.io/en/fastmiso/)
+
+Alternative polyadenylation - [DaPars](https://github.com/ZhengXia/dapars)
+
+## Functional Enrichment
+[EnrichR](http://amp.pharm.mssm.edu/Enrichr/)
+
+[GOSeq](http://bioconductor.org/packages/release/bioc/html/goseq.html)
+
+[Blast2GO](https://www.blast2go.com/)
 
 # Additional References
 Influence of RNA extraction - [Sultan et al 2014](http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-15-675)
